@@ -3,17 +3,13 @@ import {
   Shield, 
   MapPin, 
   Phone, 
-  User, 
   Send, 
   AlertTriangle, 
-  CheckCircle, 
-  Clock, 
   Wifi, 
   Battery, 
   Radio,
   Loader2,
   X,
-  Navigation,
   Compass,
   AlertOctagon,
   Check
@@ -115,7 +111,7 @@ export const CitizenPortal: React.FC<CitizenPortalProps> = ({ onReportSubmitted 
     }, 1200);
   };
 
-  const handleCallSimulate = (title: string, number: string) => {
+  const handleCallSimulate = (title: string, _hotline?: string) => {
     setActiveCallScreen(title);
   };
 

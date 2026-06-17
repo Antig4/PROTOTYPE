@@ -145,7 +145,6 @@ export const SuperAdminPortal: React.FC<SuperAdminPortalProps> = ({
   const [exportProgress, setExportProgress] = useState<number | null>(null);
   const [exportTitle, setExportTitle] = useState('');
   const [toastMessage, setToastMessage] = useState<string | null>(null);
-  const [showReportPDFModal, setShowReportPDFModal] = useState<any | null>(null);
 
   // Roster database with state to support full interactivity
   const [rosters, setRosters] = useState<Record<string, Array<{ name: string; rank: string; badge: string; status: string; shift: string }>>>({
